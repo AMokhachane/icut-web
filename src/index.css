@@ -1,0 +1,93 @@
+/* ===== Colours ===== */
+:root {
+  --black: #141416;
+  --charcoal: #222226;
+  --red: #d3202a;
+  --white: #f6f4f1;
+  --grey: #b9b7b3;
+}
+
+/* ===== Basics ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font: 16px/1.55 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===== Headings ===== */
+h1,
+h2 {
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: clamp(38px, 5.4vw, 62px);
+  line-height: 1.08;
+}
+
+h1 em {
+  color: var(--red);
+  font-style: normal;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 24px;
+}
+
+/* ===== Shared pieces ===== */
+.container {
+  max-width: 1040px;
+  margin: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.section {
+  padding: 70px 0;
+}
+
+.light {
+  background: var(--white);
+  color: var(--black);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.logo {
+  font: 700 34px Georgia, serif;
+  color: var(--red);
+  text-decoration: none;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--red);
+  color: #fff;
+  padding: 13px 22px;
+  border: 0;
+  border-radius: 8px;
+  font: 700 16px 'Segoe UI', system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
